@@ -1,0 +1,414 @@
+[
+ {
+  "name": "AI-CA-01",
+  "type": "vless",
+  "server": "179.255.176.26",
+  "port": 20129,
+  "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "betmenvpn.store",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8",
+   "short-id": "0c68c075fb4afb06"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-CH-02",
+  "type": "vless",
+  "server": "83.141.70.167",
+  "port": 443,
+  "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "ch.primarymaster.online",
+  "client-fingerprint": "chrome",
+  "reality-opts": {
+   "public-key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
+   "short-id": "8b8dd8a1c0c468d3"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-DE-03",
+  "type": "hysteria2",
+  "server": "135.126.21.107",
+  "port": 443,
+  "password": "6ac6d17d-040c-4fab-940e-8f5d72c3fed6",
+  "skip-cert-verify": true,
+  "sni": "de2-balance.rezproffx.ru"
+ },
+ {
+  "name": "AI-DE-04",
+  "type": "ss",
+  "server": "47.254.167.157",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+  "udp": true
+ },
+ {
+  "name": "AI-DE-05",
+  "type": "vless",
+  "server": "196.196.149.18",
+  "port": 443,
+  "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "4935e4t.de25.h1clayd.click",
+  "client-fingerprint": "chrome",
+  "reality-opts": {
+   "public-key": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
+   "short-id": "6976d670818644cc"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-DE-06",
+  "type": "vless",
+  "server": "13.141.36.63",
+  "port": 443,
+  "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "4935e4t.de25.h1clayd.click",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
+   "short-id": "6976d670818644cc"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-DE-07",
+  "type": "vless",
+  "server": "www.npmjs.com",
+  "port": 2053,
+  "uuid": "4b4c75c8-d676-5215-e937-512446a5638b",
+  "udp": true,
+  "tls": true,
+  "servername": "demsnp.welnax.ir",
+  "client-fingerprint": "chrome",
+  "skip-cert-verify": true,
+  "network": "ws",
+  "ws-opts": {
+   "path": "/d0420e4972",
+   "headers": {
+    "Host": "demsnp.welnax.ir"
+   }
+  }
+ },
+ {
+  "name": "AI-IT-08",
+  "type": "ss",
+  "server": "202.50.253.45",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-09",
+  "type": "ss",
+  "server": "202.50.253.99",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-10",
+  "type": "ss",
+  "server": "202.50.253.54",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-11",
+  "type": "ss",
+  "server": "202.50.253.63",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-12",
+  "type": "ss",
+  "server": "202.50.253.36",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-13",
+  "type": "ss",
+  "server": "202.50.253.72",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-14",
+  "type": "ss",
+  "server": "202.50.253.81",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-15",
+  "type": "ss",
+  "server": "202.50.253.18",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-16",
+  "type": "ss",
+  "server": "202.50.253.27",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-IT-17",
+  "type": "ss",
+  "server": "202.50.253.90",
+  "port": 19999,
+  "cipher": "aes-256-gcm",
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+  "udp": true
+ },
+ {
+  "name": "AI-NL-18",
+  "type": "vless",
+  "server": "196.196.148.76",
+  "port": 443,
+  "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "8a2e72t.nl20.h1clayd.shop",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA",
+   "short-id": "8d0d0679f42ffd98"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-NL-19",
+  "type": "vless",
+  "server": "196.196.148.85",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "5d0319t.nl7.h1clayd.click",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+   "short-id": "361d0dd59c70516f"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-NL-20",
+  "type": "vless",
+  "server": "196.245.52.183",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "15b171g.nl7.h1clayd.click",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+   "short-id": "50a749f0eccb628c"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "5b79e8a94241"
+  }
+ },
+ {
+  "name": "AI-NL-21",
+  "type": "vless",
+  "server": "79.182.39.135",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "15b171g.nl7.h1clayd.click",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+   "short-id": "50a749f0eccb628c"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "5b79e8a94241"
+  }
+ },
+ {
+  "name": "AI-NL-22",
+  "type": "vless",
+  "server": "196.245.52.178",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "15b171g.nl7.h1clayd.click",
+  "client-fingerprint": "chrome",
+  "reality-opts": {
+   "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+   "short-id": "50a749f0eccb628c"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "5b79e8a94241"
+  }
+ },
+ {
+  "name": "AI-NL-23",
+  "type": "vless",
+  "server": "8a2e72t.nl11.h1clayd.click",
+  "port": 443,
+  "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+  "udp": true,
+  "tls": true,
+  "flow": "xtls-rprx-vision",
+  "servername": "8a2e72t.nl11.h1clayd.click",
+  "client-fingerprint": "chrome",
+  "reality-opts": {
+   "public-key": "VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA",
+   "short-id": "8d0d0679f42ffd98"
+  },
+  "skip-cert-verify": true
+ },
+ {
+  "name": "AI-NL-24",
+  "type": "vless",
+  "server": "196.242.10.38",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "15b171g.nl7.h1clayd.click",
+  "client-fingerprint": "firefox",
+  "reality-opts": {
+   "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+   "short-id": "50a749f0eccb628c"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "5b79e8a94241"
+  }
+ },
+ {
+  "name": "AI-TW-25",
+  "type": "anytls",
+  "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+  "port": 443,
+  "password": "0324fbc29561",
+  "skip-cert-verify": true,
+  "sni": "px.ads.linkedin.com"
+ },
+ {
+  "name": "AI-TW-26",
+  "type": "anytls",
+  "server": "a54ge.df6h451rh.xin",
+  "port": 443,
+  "password": "0324fbc29561",
+  "skip-cert-verify": true,
+  "sni": "docs.microsoft.com"
+ },
+ {
+  "name": "AI-TW-27",
+  "type": "anytls",
+  "server": "er8u54dh.df6h451rh.xin",
+  "port": 443,
+  "password": "2902c46c8493",
+  "skip-cert-verify": true,
+  "sni": "px.ads.linkedin.com"
+ },
+ {
+  "name": "AI-US-28",
+  "type": "vless",
+  "server": "162.35.101.177",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "0592efg.us8.h1clayd.click",
+  "client-fingerprint": "edge",
+  "reality-opts": {
+   "public-key": "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk",
+   "short-id": "bd8f712209a9c283"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "99f2107b03f8"
+  }
+ },
+ {
+  "name": "AI-US-29",
+  "type": "vless",
+  "server": "153.56.230.6",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "udp": true,
+  "tls": true,
+  "servername": "0592efg.us8.h1clayd.click",
+  "client-fingerprint": "edge",
+  "reality-opts": {
+   "public-key": "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk",
+   "short-id": "bd8f712209a9c283"
+  },
+  "skip-cert-verify": true,
+  "network": "grpc",
+  "grpc-opts": {
+   "grpc-service-name": "99f2107b03f8"
+  }
+ },
+ {
+  "name": "AI-US-30",
+  "type": "vmess",
+  "server": "cg1c02.waimaojd.com",
+  "port": 443,
+  "uuid": "332774e5-9371-48bb-b518-1fe56c7268da",
+  "alterId": 0,
+  "cipher": "auto",
+  "udp": true,
+  "tls": true,
+  "servername": "cg1c02.waimaojd.com",
+  "skip-cert-verify": true,
+  "network": "ws",
+  "ws-opts": {
+   "path": "/api/v1/graphql",
+   "headers": {
+    "Host": "cg1c02.waimaojd.com"
+   }
+  }
+ }
+]
