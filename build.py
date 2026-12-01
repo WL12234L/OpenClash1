@@ -38,7 +38,7 @@ DROP_TYPES = {"http", "socks5", "ssr", "hysteria", "wireguard", "mieru"}
 # 单节点名称长度上限，太长会让 OpenClash 界面错乱
 MAX_NAME = 40
 # 总节点上限，OpenClash 跑太多节点会卡
-MAX_NODES = 700
+MAX_NODES = 300
 
 HK_PAT = re.compile(r"香港|🇭🇰|HK|Hong", re.I)
 
@@ -267,23 +267,26 @@ def main():
                 "name": "♻️ 自动选择",
                 "type": "url-test",
                 "url": "http://www.gstatic.com/generate_204",
-                "interval": 300,
+                "interval": 600,
                 "tolerance": 50,
+                "lazy": True,
                 "proxies": names,
             },
             {
                 "name": "🤖 AI 专线",
                 "type": "fallback",
                 "url": "https://www.gstatic.com/generate_204",
-                "interval": 180,
+                "interval": 600,
+                "lazy": True,
                 "proxies": ai_names + ["♻️ 自动选择"],
             },
             {
                 "name": "🇭🇰 香港节点",
                 "type": "url-test",
                 "url": "http://www.gstatic.com/generate_204",
-                "interval": 300,
+                "interval": 600,
                 "tolerance": 50,
+                "lazy": True,
                 "proxies": hk_names,
             },
             {"name": "🎯 直连", "type": "select", "proxies": ["DIRECT"]},
