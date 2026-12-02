@@ -38,7 +38,7 @@ DROP_TYPES = {"http", "socks5", "ssr", "hysteria", "wireguard", "mieru"}
 # 单节点名称长度上限，太长会让 OpenClash 界面错乱
 MAX_NAME = 40
 # 总节点上限，OpenClash 跑太多节点会卡
-MAX_NODES = 300
+MAX_NODES = 100
 
 HK_PAT = re.compile(r"香港|🇭🇰|HK|Hong", re.I)
 
